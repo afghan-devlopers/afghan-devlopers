@@ -108,22 +108,8 @@
 
 </p>
 
-<p align="center">
-  <a href="https://github.com/afghan-devlopers">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=afghan-devlopers&langs_count=8&layout=compact&theme=radical&border_radius=10" alt="Top Languages" />
-  </a>
-</p>
 
-![Top language](https://stats.pphat.top/languages?username=afghan-devlopers)
-<br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/abozanona/abozanona/output/pacman-contribution-graph.svg">
-</picture>
 
-<div align="center">
-  <img src="none" alt="Bottom Line" width="100%" />
-</div>
+
 
